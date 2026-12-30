@@ -1,0 +1,10 @@
+title: AI 卡网大全
+description: 在线 AI 卡网店铺、所在平台和库存，每日同步自 AI卡网（kawang.club）。
+lang: zh-CN
+markdown: kramdown
+kramdown:
+  input: GFM
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
