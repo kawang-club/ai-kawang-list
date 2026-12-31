@@ -1,50 +1,50 @@
 {
   "source": "AI卡网（kawang.club）",
   "license": "CC BY 4.0",
-  "date": "2026-12-30",
-  "online": "2,209",
-  "inStock": "1,882",
+  "date": "2026-12-31",
+  "online": "2,208",
+  "inStock": "1,890",
   "platforms": [
     {
       "name": "链动小铺",
       "shops": "1,410",
-      "goods": "74,200",
+      "goods": "74,437",
       "plus": "¥22",
       "gemini": "¥30",
       "pay": "平台",
       "after": "先找店家，平台兜底",
       "url": "https://kawang.club/platform/ldxp",
       "id": "ldxp",
-      "stock": "1,159"
+      "stock": "1,167"
     },
     {
       "name": "16688",
-      "shops": "427",
-      "goods": "20,596",
-      "plus": "¥22.40",
-      "gemini": "¥29.05",
+      "shops": "426",
+      "goods": "21,090",
+      "plus": "¥23.50",
+      "gemini": "¥28.16",
       "pay": "平台",
       "after": "先找店家，平台兜底",
       "url": "https://kawang.club/platform/16688",
       "id": "16688",
-      "stock": "382"
+      "stock": "384"
     },
     {
       "name": "自建站",
       "shops": "201",
-      "goods": "8,659",
+      "goods": "8,468",
       "plus": "¥22.77",
       "gemini": "¥30",
       "pay": "店主",
       "after": "只能找店主",
       "url": "https://kawang.club/platform/self-hosted",
       "id": "self-hosted",
-      "stock": "186"
+      "stock": "184"
     },
     {
       "name": "云猫寄售",
       "shops": "160",
-      "goods": "2,718",
+      "goods": "2,737",
       "plus": "¥31.90",
       "gemini": "¥60.48",
       "pay": "平台",
@@ -56,8 +56,8 @@
     {
       "name": "卡密小店",
       "shops": "11",
-      "goods": "124",
-      "plus": "¥43",
+      "goods": "121",
+      "plus": "¥29.90",
       "gemini": "—",
       "pay": "平台",
       "after": "先找店家，平台兜底",
