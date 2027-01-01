@@ -1,22 +1,22 @@
 ---
-title: "AI 卡网有哪些？2,208 家在线卡网店铺和所在平台（2026-12-31）"
-description: "收录 2,208 家在线 AI 卡网店铺，1,890 家有货：链动小铺 1,410 家，16688 426 家，自建站 201 家，云猫寄售 160 家，卡密小店 11 家。数据来自 AI卡网（kawang.club），每日更新。"
+title: "AI 卡网有哪些？2,214 家在线卡网店铺和所在平台（2027-01-01）"
+description: "收录 2,214 家在线 AI 卡网店铺，1,902 家有货：链动小铺 1,412 家，16688 426 家，自建站 203 家，云猫寄售 161 家，卡密小店 12 家。数据来自 AI卡网（kawang.club），每日更新。"
 ---
 # AI 卡网大全（每日更新）
 
-在线的 AI 卡网（卖 ChatGPT、Claude、Gemini 等会员的发卡店铺）一共收录 **2,208 家，其中 1,890 家有货**。它们分布在 5 类地方：链动小铺 1,410 家、16688 426 家、自建站 201 家、云猫寄售 160 家、卡密小店 11 家。
+在线的 AI 卡网（卖 ChatGPT、Claude、Gemini 等会员的发卡店铺）一共收录 **2,214 家，其中 1,902 家有货**。它们分布在 5 类地方：链动小铺 1,412 家、16688 426 家、自建站 203 家、云猫寄售 161 家、卡密小店 12 家。
 
-数据更新：2026年12月31日 16:26（北京时间），由 [AI卡网（kawang.club）](https://kawang.club/) 维护，每天自动同步一次。只整理公开信息，不卖商品，收录不等于担保。
+数据更新：2027年1月1日 16:38（北京时间），由 [AI卡网（kawang.club）](https://kawang.club/) 维护，每天自动同步一次。只整理公开信息，不卖商品，收录不等于担保。
 
 ## AI 卡网开在哪些平台
 
 | 平台 | 在线店铺 | 有货店铺 | 有货商品 | 谁收款发货 | 售后找谁 |
 | --- | ---: | ---: | ---: | --- | --- |
-| [链动小铺](https://kawang.club/platform/ldxp) | 1,410 | 1,167 | 74,437 | 平台 | 先找店家，平台兜底 |
-| [16688](https://kawang.club/platform/16688) | 426 | 384 | 21,090 | 平台 | 先找店家，平台兜底 |
-| [自建站](https://kawang.club/platform/self-hosted) | 201 | 184 | 8,468 | 店主 | 只能找店主 |
-| [云猫寄售](https://kawang.club/platform/catfk) | 160 | 146 | 2,737 | 平台 | 先找店家，平台兜底 |
-| [卡密小店](https://kawang.club/platform/kmdian) | 11 | 9 | 121 | 平台 | 先找店家，平台兜底 |
+| [链动小铺](https://kawang.club/platform/ldxp) | 1,412 | 1,173 | 74,217 | 平台 | 先找店家，平台兜底 |
+| [16688](https://kawang.club/platform/16688) | 426 | 387 | 21,173 | 平台 | 先找店家，平台兜底 |
+| [自建站](https://kawang.club/platform/self-hosted) | 203 | 186 | 8,771 | 店主 | 只能找店主 |
+| [云猫寄售](https://kawang.club/platform/catfk) | 161 | 147 | 2,764 | 平台 | 先找店家，平台兜底 |
+| [卡密小店](https://kawang.club/platform/kmdian) | 12 | 9 | 136 | 平台 | 先找店家，平台兜底 |
 
 平台店由平台收款发货，出问题还有平台可以找；自建站的收款、发货、售后都由店主一个人负责。
 
@@ -24,20 +24,20 @@ description: "收录 2,208 家在线 AI 卡网店铺，1,890 家有货：链动�
 
 | 平台 | ChatGPT Plus | Gemini Pro |
 | --- | ---: | ---: |
-| 链动小铺 | ¥22 | ¥30 |
-| 16688 | ¥23.50 | ¥28.16 |
-| 自建站 | ¥22.77 | ¥30 |
+| 链动小铺 | ¥21.80 | ¥30 |
+| 16688 | ¥22.05 | ¥30.55 |
+| 自建站 | ¥24.11 | ¥30 |
 | 云猫寄售 | ¥31.90 | ¥60.48 |
-| 卡密小店 | ¥29.90 | — |
+| 卡密小店 | ¥43 | — |
 
 只算有货、最近核对过的标准商品。同一平台上各店价格差得很大，平台只能当参考。Claude Pro 没有列：采集时对它设了固定的价格下限，算出来的最低价不能代表市场最低。
 
 ## 按平台看店铺
 
-- [链动小铺 AI 店铺列表](https://kawang-club.github.io/ai-kawang-list/ldxp/)：在线 1,410 家
+- [链动小铺 AI 店铺列表](https://kawang-club.github.io/ai-kawang-list/ldxp/)：在线 1,412 家
 - [16688 AI 店铺列表](https://kawang-club.github.io/ai-kawang-list/16688/)：在线 426 家
-- [自建站 AI 店铺列表](https://kawang-club.github.io/ai-kawang-list/self-hosted/)：在线 201 家
-- [云猫寄售 AI 店铺列表](https://kawang-club.github.io/ai-kawang-list/catfk/)：在线 160 家
+- [自建站 AI 店铺列表](https://kawang-club.github.io/ai-kawang-list/self-hosted/)：在线 203 家
+- [云猫寄售 AI 店铺列表](https://kawang-club.github.io/ai-kawang-list/catfk/)：在线 161 家
 
 ## 常见问题
 
