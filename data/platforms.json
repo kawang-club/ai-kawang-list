@@ -1,40 +1,40 @@
 {
   "source": "AI卡网（kawang.club）",
   "license": "CC BY 4.0",
-  "date": "2027-01-01",
-  "online": "2,214",
-  "inStock": "1,902",
+  "date": "2027-01-02",
+  "online": "2,218",
+  "inStock": "1,935",
   "platforms": [
     {
       "name": "链动小铺",
-      "shops": "1,412",
-      "goods": "74,217",
-      "plus": "¥21.80",
-      "gemini": "¥30",
+      "shops": "1,411",
+      "goods": "76,968",
+      "plus": "¥21.50",
+      "gemini": "¥32.94",
       "pay": "平台",
       "after": "先找店家，平台兜底",
       "url": "https://kawang.club/platform/ldxp",
       "id": "ldxp",
-      "stock": "1,173"
+      "stock": "1,200"
     },
     {
       "name": "16688",
-      "shops": "426",
-      "goods": "21,173",
-      "plus": "¥22.05",
-      "gemini": "¥30.55",
+      "shops": "431",
+      "goods": "21,263",
+      "plus": "¥21.35",
+      "gemini": "¥38.50",
       "pay": "平台",
       "after": "先找店家，平台兜底",
       "url": "https://kawang.club/platform/16688",
       "id": "16688",
-      "stock": "387"
+      "stock": "393"
     },
     {
       "name": "自建站",
       "shops": "203",
-      "goods": "8,771",
+      "goods": "9,574",
       "plus": "¥24.11",
-      "gemini": "¥30",
+      "gemini": "¥34",
       "pay": "店主",
       "after": "只能找店主",
       "url": "https://kawang.club/platform/self-hosted",
@@ -43,27 +43,27 @@
     },
     {
       "name": "云猫寄售",
-      "shops": "161",
-      "goods": "2,764",
+      "shops": "162",
+      "goods": "2,765",
       "plus": "¥31.90",
       "gemini": "¥60.48",
       "pay": "平台",
       "after": "先找店家，平台兜底",
       "url": "https://kawang.club/platform/catfk",
       "id": "catfk",
-      "stock": "147"
+      "stock": "148"
     },
     {
       "name": "卡密小店",
-      "shops": "12",
-      "goods": "136",
-      "plus": "¥43",
+      "shops": "11",
+      "goods": "143",
+      "plus": "¥40.06",
       "gemini": "—",
       "pay": "平台",
       "after": "先找店家，平台兜底",
       "url": "https://kawang.club/platform/kmdian",
       "id": "kmdian",
-      "stock": "9"
+      "stock": "8"
     }
   ]
 }
